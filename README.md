@@ -70,11 +70,11 @@ neo = {
 ## ⚡ Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#1171](https://github.com/Panniantong/Agent-Reach/pull/1171) in [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach)
-2. 💪 Opened PR [#1171](https://github.com/Panniantong/Agent-Reach/pull/1171) in [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach)
-3. 🎉 Merged PR [#11496](https://github.com/TensorBlock/awesome-mcp-servers/pull/11496) in [TensorBlock/awesome-mcp-servers](https://github.com/TensorBlock/awesome-mcp-servers)
-4. 🎉 Merged PR [#1154](https://github.com/Panniantong/Agent-Reach/pull/1154) in [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach)
-5. 💪 Opened PR [#3503](https://github.com/sickn33/agentic-awesome-skills/pull/3503) in [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills)
+1. 💪 Opened PR [#10324](https://github.com/punkpeye/awesome-remote-mcp-servers/pull/10324) in [punkpeye/awesome-remote-mcp-servers](https://github.com/punkpeye/awesome-remote-mcp-servers)
+2. 🎉 Merged PR [#1171](https://github.com/Panniantong/Agent-Reach/pull/1171) in [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach)
+3. 💪 Opened PR [#1171](https://github.com/Panniantong/Agent-Reach/pull/1171) in [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach)
+4. 🎉 Merged PR [#11496](https://github.com/TensorBlock/awesome-mcp-servers/pull/11496) in [TensorBlock/awesome-mcp-servers](https://github.com/TensorBlock/awesome-mcp-servers)
+5. 🎉 Merged PR [#1154](https://github.com/Panniantong/Agent-Reach/pull/1154) in [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach)
 <!--END_SECTION:activity-->
 
 ---
