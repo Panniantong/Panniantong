@@ -9,7 +9,7 @@
 
 ---
 
-## 👋 Hi, I'm Neo
+## 👋 Hi, I'm Neo Pan
 
 Founder of [**Agent Reach**](https://github.com/Panniantong/Agent-Reach) (127k+ ★) and [**agent-reach.ai**](https://agent-reach.ai).
 
@@ -19,7 +19,7 @@ Always glad to connect with fellow founders, hands-on growth/content builders, a
 
 ```python
 neo = {
-    "name": "Neo",
+    "name": "Neo Pan",
     "building": "Agent Reach (127k+ ★) · https://agent-reach.ai",
     "exploring": "Tiny teams + AI-native business leverage",
     "contact": "neo@agent-reach.ai",
@@ -89,7 +89,7 @@ neo = {
 <div align="center">
 
 [![Email](https://img.shields.io/badge/neo%40agent--reach.ai-2563EB?style=for-the-badge&logo=maildotru&logoColor=white)](mailto:neo@agent-reach.ai)
-[![X](https://img.shields.io/badge/@lallalalalpan-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/lallalalalpan)
+[![X](https://img.shields.io/badge/@iamneopan-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/iamneopan)
 [![Website](https://img.shields.io/badge/agent--reach.ai-111827?style=for-the-badge&logo=googlechrome&logoColor=white)](https://agent-reach.ai)
 
 </div>
