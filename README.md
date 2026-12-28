@@ -13,7 +13,7 @@
 
 Founder of [**Agent Reach**](https://github.com/Panniantong/Agent-Reach) (127k+ ★) and [**agent-reach.ai**](https://agent-reach.ai).
 
-Right now I'm exploring the business leverage of **tiny teams + AI-native systems** — building tools and workflows that let small groups move with outsized speed and clarity.
+Building **AI-native products & systems** — designing software, agent infrastructure, and workflows built to scale with speed and clarity.
 
 Always glad to connect with fellow founders, hands-on growth/content builders, and interesting people working on cool things. Feel free to say hi via email, X, or WeChat.
 
@@ -21,7 +21,7 @@ Always glad to connect with fellow founders, hands-on growth/content builders, a
 neo = {
     "name": "Neo Pan",
     "building": "Agent Reach (127k+ ★) · https://agent-reach.ai",
-    "exploring": "Tiny teams + AI-native business leverage",
+    "focus": "AI-native products & systems",
     "contact": "neo@agent-reach.ai",
 }
 ```
